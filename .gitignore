@@ -1,0 +1,46 @@
+# Python virtual environment
+venv/
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+Dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (large / generated)
+# Keep raw data for reproducibility if needed, but ignore by default
+# Uncomment if you want to exclude raw data
+# data/raw/
+# data/processed/
+
+# Model files
+model/*.h5
+model/*.ckpt
+
+# Generated figures / plots
+figures/
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor folders
+.idea/
+.vscode/
